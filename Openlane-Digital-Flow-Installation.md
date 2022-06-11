@@ -3,3 +3,9 @@
 Please follow the sequence after successful installation of Ubuntu
 
 Open Terminal Window by pressing `ctrl` + `alt` + `tab`
+
+$`sudo apt-get update`
+
+
+
+
