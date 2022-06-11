@@ -94,7 +94,7 @@ You can either follow the below sequence or Please look into [Complete Environme
 
 $`cd`
 
-$`mkdir -p caravel_installation`  "You can give any repo name as you wish"
+$`mkdir -p caravel_installation`  "You can give any directory name as you wish"
 
 $`cd caravel_installation`
 
