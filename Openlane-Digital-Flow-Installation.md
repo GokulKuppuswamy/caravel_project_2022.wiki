@@ -60,7 +60,7 @@ $`sudo apt install git`
 
 **Caravel, Openlane and PDK Installation** 
 
-You can either follow the below sequence or Please look into [Complete Environment Setup] for up to date installation sequence (https://github.com/efabless/caravel_user_project/blob/main/docs/source/quickstart.rst)
+You can either follow the below sequence or Please look into [Complete Environment Setup](https://github.com/efabless/caravel_user_project/blob/main/docs/source/quickstart.rst)  for up to date installation sequence 
 
 **Setting Up Github Repository** #These are done in the browser
 
