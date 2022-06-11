@@ -5,9 +5,11 @@ Please follow the sequence after successful installation of Ubuntu
 Open Terminal Window by pressing `ctrl` + `alt` + `tab`
 
 Go to the Home directory
+
 $`cd`
 
 $`sudo apt-get update`
+
 $`sudo apt update`
 
 Git needs to be installed for Cloning from Repositories
@@ -23,6 +25,7 @@ $`sudo apt install git`
 > Check if the System is up to date
 
 > $`sudo apt-get update`
+
 > $`sudo apt update`
 
 > Install Docker using the following command
@@ -120,6 +123,7 @@ $`git push -u origin <my_branch>`
 #Git Environment is successfully set up, Now Local environment can be set up
 
 #<directory_name> is the name of the directory which we created earlier. In my case it's `caravel_installation`
+
 $`export OPENLANE_ROOT=~/<directory_name>/openlane` # you need to export this whenever you start a new shell or put it in .bashrc
 
 $`export PDK_ROOT=~/<directory_name>/pdks` # you need to export this whenever you start a new shell or put it in .bashrc
